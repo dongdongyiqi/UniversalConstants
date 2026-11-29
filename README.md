@@ -4,6 +4,10 @@
 
 <h1>🌌 UniversalConstants Library (v1.0.0)</h1>
 
+[![Language](https://img.shields.io/badge/语言-C%2B%2B17-blue)](#)
+[![Math](https://img.shields.io/badge/科学-高精度计算-success)](#)
+[![Feature](https://img.shields.io/badge/特性-GMP%20支持-orange)](#)
+
 <p><strong>UniversalConstants</strong> is a modern <strong>universal constants library</strong> built with C++17.</p>
 
 <p>This library introduces an innovative <strong>"Parentheses Precision Syntax" <code>NAME(digits)</code></strong>, achieving ultimate interface unification. Whether you are performing arbitrary-precision calculations in pure mathematics or working within the experimental measurement limits of modern physics, UniversalConstants dynamically allocates underlying computing power to support your high-precision scientific and engineering workflows seamlessly.</p>
