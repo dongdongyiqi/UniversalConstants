@@ -7,6 +7,10 @@
 
 <h1>🌌 UniversalConstants Library (v1.0.0)</h1>
 
+[![Language](https://img.shields.io/badge/语言-C%2B%2B17-blue)](#)
+[![Math](https://img.shields.io/badge/科学-高精度计算-success)](#)
+[![Feature](https://img.shields.io/badge/特性-GMP%20支持-orange)](#)
+
 <p><strong>UniversalConstants</strong> 是一个基于 C++17 打造的<strong>常用常数库</strong>。</p>
 
 <p>本项目创新性地采用了 <strong>“括号控位语法”<code>NAME(digits)</code></strong>，完美实现了接口的终极统一。无论是面对纯数学理论的无限精度计算，还是面对人类物理实验测量的极限截断，本库都能动态调配底层算力，优雅丝滑地支撑你的每一场高精度科研和工程运算。</p>
